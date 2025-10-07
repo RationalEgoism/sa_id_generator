@@ -35,7 +35,7 @@ def generate_sa_id_number(birth_date, gender='M'):
         sequence = random.randint(0, 4999)
     
     # Цифра гражданства (0 - гражданин ЮАР, 1 - постоянный резидент)
-    citizenship = '1'
+    citizenship = '0'
     
     # Обычно 8 или 9
     race_digit = random.choice(['8', '9'])
@@ -65,10 +65,12 @@ x = 410
 y = 710
 
 try:
-    font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 38)
+    # Используем Arial Bold из проекта
+    font = ImageFont.truetype("Arial_Bold.ttf", 38)
 except:
+    # Резервный вариант - системный шрифт
     try:
-        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial.ttf", 38)
+        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 38)
     except:
         font = ImageFont.load_default()
 
