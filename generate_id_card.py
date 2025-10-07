@@ -66,11 +66,11 @@ y = 710
 
 try:
     # Используем Arial Bold из проекта
-    font = ImageFont.truetype("Arial_Bold.ttf", 38)
+    font = ImageFont.truetype("Arial_Bold.ttf", 44)
 except:
     # Резервный вариант - системный шрифт
     try:
-        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 38)
+        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 44)
     except:
         font = ImageFont.load_default()
 
