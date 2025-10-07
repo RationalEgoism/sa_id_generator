@@ -4,6 +4,9 @@ __pycache__/
 *$py.class
 *.so
 .Python
+env/
+venv/
+ENV/
 build/
 develop-eggs/
 dist/
@@ -19,41 +22,23 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
-# Virtual Environment
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# Временные файлы
+*.pyc
+*.pyo
+*.pyd
 .DS_Store
+.idea/
+.vscode/
 
-# Environment variables
-.env
-.env.local
+# Временные изображения (не отправляем результаты генерации)
+id_card_with_number.png
 
-# Logs
-*.log
-
-# Testing
-.coverage
-htmlcov/
-.pytest_cache/
-.tox/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# Distribution / packaging
-*.egg-info/
-dist/
-build/
-
+# Временные скрипты для тестирования
+coordinate_grid.py
+find_coordinates.py
+create_id.py
+test_*.py
+debug_*.py
+analyze_*.py
+*_test.py
